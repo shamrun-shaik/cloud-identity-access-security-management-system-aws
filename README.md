@@ -137,31 +137,31 @@ cloud-identity-access-security-management-system-aws/
 ## Screenshots
 
 ### 1. IAM Users
-![IAM Users](screenshots/01-iam-users.png)
+![IAM Users](01-iam-users.png)
 
 ### 2. IAM Groups
-![IAM Groups](screenshots/02-iam-groups.png)
+![IAM Groups](02-iam-groups.png)
 
 ### 3. IAM Roles
-![IAM Roles](screenshots/03-iam-roles.png)
+![IAM Roles](03-iam-roles.png)
 
 ### 4. S3 Bucket
-![S3 Bucket](screenshots/04-s3-bucket.png)
+![S3 Bucket](04-s3-bucket.png)
 
 ### 5. Password Policy
-![Password Policy](screenshots/05-password-policy.png)
+![Password Policy](05-password-policy.png)
 
 ### 6. MFA
-![MFA](screenshots/06-mfa.png)
+![MFA](06-mfa.png)
 
 ### 7. RBAC
-![RBAC](screenshots/07-rbac.png)
+![RBAC](07-rbac.png)
 
 ### 8. Access Denied Test
-![Access Denied](screenshots/08-access-denied.png)
+![Access Denied](08-access-denied.png)
 
 ### 9. CloudTrail & Last Accessed
-![CloudTrail](screenshots/09-cloudtrail-last-accessed.png)
+![CloudTrail](09-cloudtrail-last-accessed.png)
 
 ---
 
